@@ -1,0 +1,22 @@
+Group,Member,MemberType
+Domain Admins,CONTOSO\ahmed.mostafa,User
+Domain Admins,CONTOSO\svc-backup,User
+Domain Admins,CONTOSO\it.admin,User
+Enterprise Admins,CONTOSO\ahmed.mostafa,User
+Finance Team,CONTOSO\sara.adel,User
+Finance Team,CONTOSO\mona.hassan,User
+Finance Team,CONTOSO\kareem.fathy,User
+Helpdesk,CONTOSO\kareem.fathy,User
+Helpdesk,CONTOSO\nada.kamal,User
+Helpdesk,CONTOSO\youssef.ibrahim,User
+IT Support,CONTOSO\it.admin,User
+IT Support,CONTOSO\youssef.ibrahim,User
+IT Support,CONTOSO\nada.kamal,User
+File Server Operators,CONTOSO\it.admin,User
+File Server Operators,CONTOSO\svc-backup,User
+Remote Desktop Users,CONTOSO\sara.adel,User
+Remote Desktop Users,CONTOSO\omar.said,User
+Remote Desktop Users,CONTOSO\kareem.fathy,User
+Remote Desktop Users,CONTOSO\mona.hassan,User
+Old Project Team,CONTOSO\omar.said,User
+Old Project Team,CONTOSO\mona.hassan,User
